@@ -1,33 +1,118 @@
-- Main Features
-  - [x] Dynamic Page Loading
-  - [ ] Dynamic navbar elements
-  - [ ] Data preloading
+This is a list of features that should be implemented in the final version, a spec, if you will. Items with a check mean that they've been completed AND merged into the main branch. A feature listed in **bold** indicates that it is a current priority.  A '?' proceeding a feature means that it is being considered, and may not be put into the final product. A feature listed in _italics_ means that it is being deferred to a later (unspecified) version. A feature listend in a ~~strikethrough~~ indicates that it was considered, but will not be implemented.
 
-  See [#7](/Divisors/Project-Cuttlefish/issues/7)
+For more information into when each feature is scheduled to be implemented, see the [milestones](/Divisors/Project-Cuttlefish/milestones) (the current one is [α 0.2](https://github.com/Divisors/Project-Cuttlefish/milestones/%CE%B1%200.2)).
 
-    If a user hovers over a link, data for the page that they would navigate to should be loaded. If not all of the data (e.g., pictures), at least load enough to show the page immediately.
-  - [ ] UAC settings
+ - Main Features
+   - [ ] UAC settings
+     - Desktop view upper-right corner dropdown of the user info, or drawer panel in mobile view
+   - Browser compat
+     - [x] Chrome (msv 47)
+     - [ ] Firefox (msv ?)
+     - [ ] Safari (msv 7/8)
+       - May need lower msv because people on older desktops
+     - [ ] iOS Safari (min. version 7/8)
+     - [ ] IE 11
+     - [ ] Edge 
+ - UX
+   - Global
+     - [x] Dynamic page loading api
+     - [ ] Dynamic navbar elements
+     - [ ] _Transitions?_
+     - [ ] Data preloading [#7](/Divisors/Project-Cuttlefish/issues/7)
+       - If a user hovers over a link, data for the page that they would navigate to should be loaded. If not all of the data (e.g., pictures), at least load enough to show the page immediately.
+   - Student
+     - _Home screen_
+       - [ ] Notifications list
+         - [ ] Links in list work
+       - [ ] Shows broadcasted events
+         - Like discipline messages, snow day stuff, etc. in a large banner at the bottom of the screen
+     - Schedule view
+       - [x] Shows schedule list
+       - [ ] Clubs in schedule list (incl. meeting type, e.g., swim meet vs. swim practice)
+       - [ ] Shows schedule from other days
+         - [x] Easy navigation between days
+         - [ ] Touch swipe in mobile?
+       - [ ] Calendar view
+     - Assignment List View
+       - [x] Show assignment status (assigned, turned in, graded)
+       - [x] Dynamic loading
+       - [ ] Sorting of assignments by column
+       - [ ] Filtering of assignments (old assignments don't show up, unless they've been graded recently, etc.)
+       - [x] Links to individual assignment pages
+       - [x] Links to class page
+       - [x] Mobile view
+       - [x] Desktop view
+     - Assignment Info View
+       - [x] Show assignment status
+       - [x] Dynamic loading
+       - [x] Show assigned/due dates
+       - [ ] Mobile view
+       - [x] Desktop view
+     - Class Page View
+       - [ ] Dynamic loading
+       - [ ] Tabbed navigation
+         - [ ] **Figure out names for the tab names**
+       - [ ] Resources page with items
+         - [ ] _Separate loading for individual resource pages_
+         - [ ] Resource item page
+       - [ ] Home page with abstract of course & stuff
+       - [ ] Student roster
+       - [ ] Mobile view
+       - [ ] Desktop view
+   - Teacher
+     - _Home page_
+       - [ ] Figure out what goes here
+       - [ ] Maybe some sort of tutorial
+     - Schedule View
+       - [ ] Shows schedule
+       - [ ] Allows marking attendance
+       - [ ] Links to class pages
+     - Class Page View
+       - [ ] Shows up like students would see it (mostly)
+       - [ ] Tabbed navigation
+         - [ ] **Figure out tab names**
+       - [ ] Allows editing (home page, resource pages)
+         - [ ] Uploading/inserting images
+         - [ ] Uploading/inserting files
+         - [ ] Mostly visual UI
+           - [ ] Markdown support?
+         - [ ] _Drag & Drop_
+         - [ ] _Revision history?_
+           - [ ] _git?_
+       - [ ] Allows adding assignments
+         - [ ] Shows as modal in mobile
+         - [ ] Easy, obvious button to enter ui
+         - [ ] Details visual editor
+         - [ ] _Allow adding assignment to multiple classes simultaneously?_
+         - [ ] Attachments
+           - [ ] Add file upload
+             - [ ] Specify file type
+             - [ ] Specify file name
+             - [ ] Specify file output (e.g., google drive folder, dropbox, turnitin, on-site ftp)
+           - [ ] Add quiz
+             - [ ] Maybe import from google forms (simple ui, don't have to reinvent the wheel)
+             - [ ] Automatic grading, or manual options
+             - [ ] Import from quizlet?
+           - [ ] Extensible
+         - [ ] Preview option
+         - [ ] Allow setting dates
+           - [ ] Due date
+           - [ ] Assigned date
+             - [ ] Defaults to current day
+             - For when it shows up for the student
+         - Grading
+           - [ ] No grade option (for daily homework)
+           - [ ] T/F grade option (for participation homework)
+           - [ ] Subset of grade option?
+             - This would be either for homework that is a subset of a larger assignment, like a how a thesis check is part of a paper, or for homework part of a series, such as a math homework that is given an individual participation grade
+           - [ ] 'Out of' grade option (normal assignments)
+           - [ ] _Rubric attachment/grade breakdown?_
+             - [ ] Or even showing extra credit for quizes
+           - [ ] Extra credit option
+         - [ ] Draft saving
+           - Teachers might not want to have to write this in a single sitting
+           - [ ] _Automatic saving?_
 
-    Desktop view upper-right corner dropdown of the user info, or drawer panel in mobile view
-
-- [ ] Assignment List View
-  - [x] Show assignment status (assigned, turned in, graded)
-  - [x] Dynamic loading
-  - [ ] Sorting assignments by column
-  - [ ] Filtering assignments
-  - [x] Links to assignment page
-  - [x] Links to class page
-  - [x] Mobile view
-  - [x] Desktop view
-- [ ] Assignment Info View
-  - [x] Show assignment status
-  - [x] Dynamic loading
-  - [x] Show assigned/due dates
-  - [ ] Mobile view (not finished)
-  - [x] Desktop view
-- [ ] Class Page View
-  - [ ] Dynamic loading
-
-##Note
-
+Note
+---------
 This page isn't at all complete.
